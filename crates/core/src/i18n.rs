@@ -430,6 +430,7 @@ mod tests {
             ("pt-PT", "pt"),
             ("es-MX", "es"),
             ("de-AT", "de"),
+            ("uk-UA", "uk"),
             ("ja-JP", "ja"),
             ("sv-SE", "en"),
         ];
@@ -443,6 +444,7 @@ mod tests {
         let d = crate::date::Date::new(2026, 12, 24);
         let all = [
             ("cs", "čtvrtek 24. prosince", "Prosinec 2026", "5 oken"),
+            ("uk", "четвер, 24 грудня", "Грудень 2026", "5 вікон"),
             ("de", "Donnerstag, 24. Dezember", "Dezember 2026", "5 Fenster"),
             ("es", "jueves, 24 de diciembre", "Diciembre de 2026", "5 ventanas"),
             ("hu", "december 24., csütörtök", "2026. december", "5 ablak"),
